@@ -1,0 +1,66 @@
+.MainContain {
+    width: 100%;
+    display: flex;
+    padding: 38px 100px;
+}
+
+.BrandContain {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.BrandContain h1 {
+    font-size: 75px;
+    font-weight: 900;
+}
+
+.BrandContain p {
+    margin-top: 20px;
+    width: 60%;
+    font-size: 15px;
+    font-weight: 400;
+    color: gray;
+}
+
+.BrandImage {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.shoeImage {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttonContainer {
+    margin-top: 20px;
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.button {
+
+    width: 150px;
+    height: 25px;
+    border-radius: 5px;
+}
+
+
+.LogoContainer {
+    margin-top: 10px;
+    display: flex;
+    gap: 7px;
+}
+
+.logo {
+    width: 20px;
+    height: 20px;
+}

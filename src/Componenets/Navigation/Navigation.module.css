@@ -1,0 +1,38 @@
+.naveContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    width: 100%;
+    height:100px;
+    padding:20px  40px 20px 40px;
+
+
+}
+.brandLogo{
+    width:100px
+}
+.navbar{
+    width: 30%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap :30px
+}
+
+.navItems{
+    list-style: none;
+    color: black;
+  
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+.button{
+  background-color: rgb(223, 117, 117);
+    width:100px;
+    height:40px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
