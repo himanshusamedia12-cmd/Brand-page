@@ -1,36 +1,25 @@
 import styles from "./Navigation.module.css"
 import brandLogo from "../../Images/brand_logo.png";
+import { IoMenu } from "react-icons/io5";
 
-const Navigation = () => {
-    const navItems = [
-        {
-            Name: "MENU",
-            navlink: "/menu",
-        },
-        {
-            Name: "LOCATION",
-            navlink: "/location",
-        },
-        {
-            Name: "ABOUT",
-            navlink: "/about",
-        },
-        {
-            Name: "CONTACT",
-            navlink: "/contact",
-        },
-    ];
 
-    return (<div className={styles.naveContainer}>    
+const Navigation = ({navItems , setMenu}) => {
+   
 
-        <img className={styles.brandLogo} src={brandLogo} />
-
+    return (<div className={styles.naveContainer}>
+          
+          <div className={styles.logoMenu}>
+            <IoMenu className={styles.menu} onClick={() =>{
+                setMenu(true);
+            }} />
+            <img className={styles.brandLogo} src={brandLogo} />
+      </div>
 
         <nav className={styles.navbar}>
             {
                 navItems.map((item, index) => {
                     return (<li key={index} className={styles.navItems}>
-                        <a href={item.navlink} className={styles.navItems}>
+                        <a href={item.navlink} className={styles.navItems} id={styles.navAnker}>
                             {item.Name}
                         </a>
 

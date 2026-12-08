@@ -8,11 +8,28 @@
 
 
 }
-.brandLogo{
-    width:100px
+
+.logoMenu{
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    
 }
+
+.menu{
+
+    width: 30px;
+    height: 30px;
+    display: none;
+}
+.brandLogo{
+   width:50px;
+    height: 40px;}
 .navbar{
-    width: 30%;
+    width: 40%;
+    height: 100%;
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -22,11 +39,23 @@
 .navItems{
     list-style: none;
     color: black;
-  
+    height: 90%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    
     font-weight: 700;
     text-decoration: none;
+
+    
 }
 
+#navAnker{
+
+    &:hover{
+      border-bottom: 3px solid brown;   
+    }
+}
 
 .button{
   background-color: rgb(223, 117, 117);
@@ -36,3 +65,22 @@
     cursor: pointer;
 }
 
+/* ..................................Media Queary......................................... */
+
+@media (max-width: 994px) {
+ .navbar{
+    display: none;
+ }
+
+  .brandLogo{
+    width:50px;
+    height: 40px;
+}
+
+ .menu{
+
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+}
